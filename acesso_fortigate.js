@@ -41,7 +41,7 @@
         // HTML da janela (Modal)
         const html = `
             <div id="fortigate-access-modal">
-                <h3>🔒 Acesso ao FortiGate</h3>
+                <h3>🔒 Acesso ao FortiGate!!!</h3>
                 <label for="fg-ip">Endereço IP:</label>
                 <input type="text" id="fg-ip" value="${preselectedIp || ''}" placeholder="Ex: 192.168.1.1">
                 
@@ -160,3 +160,4 @@
     }
 
 })();
+
